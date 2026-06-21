@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live-Fire Cook Index</title>
+  <meta name="description" content="A dark, extendable recipe index for live-fire and griddle cooking with heat badges, times, and temperatures." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Outdoor / live-fire cooking reference</p>
+        <h1>Heat, timing, and sear control.</h1>
+        <p class="lede">
+          A serious cook's reference for griddles, fire pits, smokers, and multi-zone setups.
+          Times and temperatures are treated as data, not decoration.
+        </p>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-card">
+          <span class="meta-label">Format</span>
+          <span class="meta-value">Static GitHub Pages</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Extensible</span>
+          <span class="meta-value">Add recipes in one file</span>
+        </div>
+        <div class="meta-card">
+          <span class="meta-label">Signature system</span>
+          <span class="meta-value">Persistent heat badges</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="index-panel">
+        <div class="panel-head">
+          <h2>Recipe index</h2>
+          <p>Search, browse, and open a cook plan.</p>
+        </div>
+
+        <label class="search-wrap" for="searchInput">
+          <span class="sr-only">Search recipes</span>
+          <input id="searchInput" type="search" placeholder="Search by recipe, protein, or method" />
+        </label>
+
+        <div class="chip-row" id="tagFilters"></div>
+
+        <div id="recipeGrid" class="recipe-grid" aria-live="polite"></div>
+      </aside>
+
+      <section class="detail-panel" aria-live="polite">
+        <div id="recipeDetail" class="detail-card"></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
